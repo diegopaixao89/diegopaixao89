@@ -1,0 +1,33 @@
+=== TÍTULO DO PERFIL (headline) ===
+Analista de TI | Python Automation | Google Workspace | DevOps | BPM
+
+=== SOBRE (resumo) ===
+Analista de TI com experiência em automação de processos, integração de sistemas corporativos e desenvolvimento de ferramentas internas.
+
+Tenho atuado na automação de fluxos de trabalho envolvendo sistemas de BPM (Zeev), Google Workspace (Admin SDK, multi-domínio), Active Directory e APIs REST — transformando processos manuais em pipelines automáticos com Python.
+
+Além da automação, desenvolvo aplicativos desktop com interface gráfica (CustomTkinter), bots com IA em produção (Telegram + Groq/LLaMA), dashboards de monitoramento operacional e sistemas full-stack (Node.js + React + TypeScript + Docker).
+
+Projetos reais no GitHub: github.com/diegopaixao89
+
+Tecnologias: Python · Node.js · TypeScript · React · Docker · Playwright · Google Workspace API · Active Directory · SQL · PowerShell
+
+=== SEÇÃO "EM DESTAQUE" ===
+Adicionar o link do GitHub: https://github.com/diegopaixao89
+
+=== HABILIDADES (adicionar nessa ordem — as mais relevantes primeiro) ===
+1. Python
+2. Automação de Processos
+3. Google Workspace Administration
+4. Active Directory
+5. Docker
+6. Node.js
+7. TypeScript
+8. React
+9. REST APIs
+10. Playwright
+11. SQL / SQLite
+12. PowerShell
+13. Linux
+14. Git / GitHub
+15. BPM (Zeev)
