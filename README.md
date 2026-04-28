@@ -1,46 +1,49 @@
 # Diego Paixão
 
-Analista de TI com foco em automação de processos, integração de sistemas e desenvolvimento de ferramentas internas. Resolvo problemas operacionais com código: se algo pode ser automatizado, deve ser automatizado.
+Profissional de TI com trajetória entre infraestrutura, suporte e automação de processos, evoluindo para desenvolvimento e práticas de DevOps.
+
+Construo soluções que eliminam trabalho manual repetitivo — desde scripts de automação corporativa até apps com interface gráfica e backends em produção.
 
 ---
 
 ## O que construo
 
-**Automação corporativa** — bots e scripts que integram sistemas de BPM, Google Workspace e Active Directory para eliminar tarefas manuais repetitivas em escala.
+**Automação corporativa** — Python + APIs REST integrando BPM, Google Workspace e Active Directory. Soluções que processam ~11 mil contas em minutos e monitoram 963 chamados em 94 unidades da rede.
 
-**Ferramentas de TI** — dashboards de monitoramento, analisadores de tickets e sistemas de suporte que dão visibilidade real sobre operações de TI.
+**Ferramentas de TI** — dashboards operacionais, analisadores de tickets e sistemas de suporte com visibilidade real sobre ambientes corporativos.
 
-**Apps desktop** — aplicativos com interface gráfica (CustomTkinter) para cenários onde um script de linha de comando não basta.
+**Apps desktop** — interfaces CustomTkinter para cenários onde linha de comando não basta: instaladores, migradores, buscadores.
 
-**Full-stack** — quando o problema exige um sistema completo, com banco de dados, API REST e frontend.
+**Bots & integrações** — sistemas em produção 24/7 com Docker, CI/CD e integração direta com LLMs (LLaMA via Groq, Gemini).
 
 ---
 
-## Tecnologias
+## Stack
 
 ```
-Python          → automação, scripts, APIs, GUI (CustomTkinter)
-Node.js / TS    → APIs REST (Fastify), Prisma ORM
-React           → SPAs com Vite + TypeScript
-SQL             → SQLite, consultas e modelagem
-Docker          → containerização e deploy
-PowerShell      → automação Windows, Active Directory
+Python          → automação, APIs REST, FastAPI, GUI (CustomTkinter), scraping
+PowerShell      → automação Windows, WPF, Active Directory
+Node.js / TS    → Fastify, Prisma ORM
+Docker / CI/CD  → containerização, deploy automático (Koyeb, GitHub Actions)
+Playwright      → automação de browser, scraping avançado
+SQL / SQLite    → modelagem e consultas
 Google Workspace API  → Admin SDK, multi-domínio
-Playwright      → automação de browser, scraping
+GenAI / LLMs    → LLaMA 3.3 (Groq), Gemini — integração em automações
+Dev tools       → Claude Code, Cursor, Codex
 ```
 
 ---
 
-## Projetos em destaque
+## Projetos
 
-| Projeto | Descrição |
-|---|---|
-| [telegram-summarizer-bot](https://github.com/diegopaixao89/telegram-summarizer-bot) | Bot de resumos com IA para grupos Telegram — em produção 24/7 no Koyeb |
-| [sigec-mvp](https://github.com/diegopaixao89/sigec-mvp) | Sistema de gestão de condomínio full-stack (Node + React + Docker) |
-| [job-search-automation](https://github.com/diegopaixao89/job-search-automation) | App desktop que busca vagas em 8 plataformas e pontua por aderência ao perfil |
-| [zeev-offboarding-automation](https://github.com/diegopaixao89/automacao-zeev-desligamento) | Automação de offboarding: Google Workspace + Active Directory via API BPM |
-| [zeev-ticket-intelligence](https://github.com/diegopaixao89/zeev-ticket-intelligence) | Análise de 963+ tickets de TI — classifica e automatiza por tipo de resolução |
-| [it-ops-dashboard](https://github.com/diegopaixao89/it-ops-dashboard) | Dashboard de monitoramento diário e semanal de chamados de TI |
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [telegram-summarizer-bot](https://github.com/diegopaixao89/telegram-summarizer-bot) | Bot de resumos inteligentes para grupos Telegram — em produção 24/7 no Koyeb | Python · Groq/LLaMA · Docker · CI/CD |
+| [automacao-zeev-desligamento](https://github.com/diegopaixao89/automacao-zeev-desligamento) | Offboarding automático: desativa Google Workspace + AD via Zeev BPM — 100% API, 100+ chamados/execução | Python · Google API · LDAP · Zeev |
+| [job-search-automation](https://github.com/diegopaixao89/job-search-automation) | App desktop que busca vagas em 8 plataformas, pontua por aderência ao perfil com IA e envia candidaturas | Python · CustomTkinter · Playwright · Gemini |
+| [price-hunter](https://github.com/diegopaixao89/price-hunter) | Buscador e comparador de preços em 9 lojas — FastAPI + app desktop, alertas Telegram e histórico SQLite | Python · FastAPI · CustomTkinter · BeautifulSoup |
+| [zeev-ticket-intelligence](https://github.com/diegopaixao89/zeev-ticket-intelligence) | Varredura, categorização e automação de 963+ chamados de TI no Zeev BPM | Python · REST API · Playwright |
+| [it-ops-dashboard](https://github.com/diegopaixao89/it-ops-dashboard) | Dashboard semanal + comparativo diário de chamados de TI com relatórios HTML automáticos | Python · Zeev API |
 
 ---
 
