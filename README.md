@@ -1,7 +1,7 @@
 <h1 align="center">Diego Paixão</h1>
 
 <p align="center">
-  <strong>Automação · DevOps Jr · Python · TI Corporativa</strong>
+  <strong>IT Automation · Python · Google Workspace · DevOps Jr · Corporate IT</strong>
 </p>
 
 <p align="center">
@@ -11,73 +11,68 @@
   <a href="mailto:diegopaixao89@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-diegopaixao89@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
+  <a href="https://github.com/diegopaixao89">
+    <img src="https://img.shields.io/badge/GitHub-diegopaixao89-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
   <img src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
 </p>
 
 ---
 
-Profissional de TI com trajetória entre infraestrutura, suporte e automação de processos, evoluindo para desenvolvimento e práticas de DevOps.
+I work at the intersection of infrastructure, support operations and software automation, building practical tools that remove manual work from corporate IT routines.
 
-Construo soluções que eliminam trabalho manual repetitivo em escala corporativa — de automações via API a apps desktop com GUI e bots em produção 24/7.
+Most of my projects are based on real operational needs: Google Workspace administration, Zeev BPM workflows, Active Directory routines, dashboards, desktop tools and bots running in production.
 
 ---
 
-## Stack
+## What I build
 
-| Área | Tecnologias |
+- Python automations integrated with REST APIs, Google Workspace and internal enterprise systems
+- Internal desktop tools with GUI for operational teams
+- Monitoring and reporting flows for IT operations
+- Bots and AI-assisted workflows running with Docker and CI/CD
+- Full-stack experiments focused on practical operations and service management
+
+## Core stack
+
+| Area | Technologies |
 |---|---|
-| **Linguagens** | Python · PowerShell · TypeScript · SQL |
-| **Automação** | APIs REST · FastAPI · Google Workspace API · Playwright · N8N |
-| **Desktop & GUI** | CustomTkinter · WPF (PowerShell) |
-| **DevOps** | Docker · CI/CD · Koyeb · GitHub Actions |
-| **Dados** | SQLite · SQLAlchemy · Prisma ORM |
-| **GenAI / LLMs** | LLaMA 3.3 (Groq) · Gemini · integração em automações |
-| **Dev tools** | Claude Code · Cursor · Codex |
+| **Languages** | Python · PowerShell · TypeScript · SQL |
+| **Automation** | REST APIs · Google Workspace Admin SDK · Playwright · N8N |
+| **Infra / Ops** | Active Directory · Microsoft 365 · Docker · GitHub Actions |
+| **Desktop** | CustomTkinter · WPF with PowerShell |
+| **Data** | SQLite · SQLAlchemy · Prisma |
+| **AI / LLM** | Groq · LLaMA 3.3 · Gemini |
 
----
+## Selected projects
 
-## Projetos
-
-### Automação Corporativa & Google Workspace
-
-| Repositório | Descrição | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| [automacao-zeev-desligamento](https://github.com/diegopaixao89/automacao-zeev-desligamento) | Offboarding automático: desativa Google Workspace + AD via Zeev BPM — 100% API, 6 camadas de validação, 100+ chamados/execução | Python · Google API · LDAP |
-| [google-workspace-manager](https://github.com/diegopaixao89/google-workspace-manager) | App desktop para gerenciamento completo de usuários Google Workspace — 6 abas, 4 domínios, threading assíncrono | Python · CustomTkinter · Admin SDK |
-| [google-accounts-mass-reset](https://github.com/diegopaixao89/google-accounts-mass-reset) | Reset em massa de senhas — ~11 mil contas em ~10 minutos, 20 threads, rate limit e backoff exponencial | Python · Admin SDK |
-| [google-drive-migrator](https://github.com/diegopaixao89/google-drive-migrator) | Migração de arquivos entre contas Google Drive — GUI CustomTkinter, validações, progresso e relatórios automáticos | Python · CustomTkinter · Drive API |
+| [automacao-zeev-desligamento](https://github.com/diegopaixao89/automacao-zeev-desligamento) | End-to-end offboarding automation through Zeev BPM, Google Workspace and Active Directory, with API-first execution and validation layers | Python · Google APIs · LDAP · REST |
+| [google-accounts-mass-reset](https://github.com/diegopaixao89/google-accounts-mass-reset) | Mass password reset flow for about 11k Google accounts with concurrency, retry logic and rate-limit handling | Python · Admin SDK |
+| [google-drive-migrator](https://github.com/diegopaixao89/google-drive-migrator) | Desktop tool for migrating files between Google Drive accounts with validation, progress tracking and reporting | Python · CustomTkinter · Drive API |
+| [zeev-ticket-intelligence](https://github.com/diegopaixao89/zeev-ticket-intelligence) | Analysis and automation of 963+ IT tickets from Zeev BPM, focused on triage, categorization and execution opportunities | Python · REST API · Playwright |
+| [it-ops-dashboard](https://github.com/diegopaixao89/it-ops-dashboard) | Weekly and daily operational dashboards covering 94 units with automated snapshots and HTML reports | Python · Zeev API |
+| [printer-installer-universal](https://github.com/diegopaixao89/printer-installer-universal) | Network printer installer with WPF UI, UAC handling and fast multi-unit scanning | PowerShell · WPF |
+| [job-search-automation](https://github.com/diegopaixao89/job-search-automation) | Job search assistant that scans multiple platforms, scores opportunities and automates application workflows | Python · CustomTkinter · Playwright · Gemini |
+| [telegram-summarizer-bot](https://github.com/diegopaixao89/telegram-summarizer-bot) | Telegram summarization bot running 24/7 in production with Docker and LLM integration | Python · Docker · SQLite · Groq |
 
-### Análise & Monitoramento de TI
+## Background
 
-| Repositório | Descrição | Stack |
-|---|---|---|
-| [zeev-ticket-intelligence](https://github.com/diegopaixao89/zeev-ticket-intelligence) | Varredura, categorização e automação de 963+ chamados de TI no Zeev BPM | Python · REST API · Playwright |
-| [it-ops-dashboard](https://github.com/diegopaixao89/it-ops-dashboard) | Dashboard semanal + comparativo diário de chamados de TI — 94 unidades, snapshots e relatórios HTML | Python · Zeev API |
+- IT Support and Infrastructure at Raiz Educacao
+- Postgraduate degree in DevOps completed
+- Postgraduate studies in Back-End Development in progress
+- Focused on automation engineering, infrastructure with development mindset, and junior DevOps / back-end opportunities
 
-### Apps Desktop & Ferramentas
+## Contact
 
-| Repositório | Descrição | Stack |
-|---|---|---|
-| [printer-installer-universal](https://github.com/diegopaixao89/printer-installer-universal) | Instalador de impressoras em rede — WPF, scan paralelo ~1s para 53 unidades, UAC e instalação remota | PowerShell · WPF |
-| [job-search-automation](https://github.com/diegopaixao89/job-search-automation) | CaçaVagas: busca em 8 plataformas, scoring por IA (Gemini / NLP), geocodificação e instalador EXE | Python · CustomTkinter · Playwright · Gemini |
-| [price-hunter](https://github.com/diegopaixao89/price-hunter) | Buscador e comparador de preços em 9 lojas — FastAPI + app CustomTkinter, alertas Telegram e histórico | Python · FastAPI · CustomTkinter |
-
-### Bots & Integrações IA
-
-| Repositório | Descrição | Stack |
-|---|---|---|
-| [telegram-summarizer-bot](https://github.com/diegopaixao89/telegram-summarizer-bot) | Bot de resumos inteligentes para grupos Telegram — Groq/LLaMA 3.3 70B, produção 24/7 no Koyeb, CI/CD via Git | Python · Docker · Groq · CI/CD |
-
----
-
-## Contato
-
-**LinkedIn:** [linkedin.com/in/diegopaixao89](https://linkedin.com/in/diegopaixao89) · **E-mail:** diegopaixao89@gmail.com
+LinkedIn: [linkedin.com/in/diegopaixao89](https://linkedin.com/in/diegopaixao89)  
+Email: [diegopaixao89@gmail.com](mailto:diegopaixao89@gmail.com)
